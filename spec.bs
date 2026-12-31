@@ -31,11 +31,11 @@ capability to the target [=browsing context=] in a time-constrained manner.
 Many capabilities in the Web are usable from JS in restricted manners.  For
 example:
 - Most browsers allow popups (through {{Window/open(url, target,
-    features)|Window.open()}} only if the user has either interacted with the
+    features)|Window.open()}}) only if the user has either interacted with the
     page recently or allowed the browser to open popups from the page's origin.
 
 - A sandboxed [[html#the-iframe-element|iframe]] cannot make itself full-screen
-    (though {{Element/requestFullscreen()}} without a specific sandbox attribute
+    (through {{Element/requestFullscreen()}}) without a specific sandbox attribute
     or a user interaction within the frame.
 
 Capability delegation means allowing a frame to dynamically relinquish its
@@ -74,7 +74,7 @@ Both the steps mentioned above are time-constrained in nature:
     consuming]], so the step is allowed only after a recent user activation.
     Moreover, the consumption of user activation here guarantees that the
     delegation mechanism can't be used more than once per user activation.  This
-    prevents malicous uses of capability delegation, like repeated delegation
+    prevents malicious uses of capability delegation, like repeated delegation
     attempts to multiple frames to effectively bypass the user activation
     restriction for the delegated API.
 
