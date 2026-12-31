@@ -162,10 +162,10 @@ will be followed by two additional steps as follows:
         Document](https://html.spec.whatwg.org/multipage/window-object.html#concept-document-window)
         is not
         [allowed-to-use](https://html.spec.whatwg.org/multipage/iframe-embed-object.html#allowed-to-use)
-        the feature indicated by <var>delegate</var>, then throw a a
+        the feature indicated by <var>delegate</var>, then throw a
         "NotAllowedError" DOMException.
 
-    2. If <var ignore="">targetOrigin</var> is a single U+002A ASTERISK character (*), then throw a
+    2. If <var ignore="">targetOrigin</var> is a single U+002A ASTERISK character (*), then throw
         a "NotAllowedError" DOMException.
 
         <div class="note">
